@@ -1,0 +1,9 @@
+.vscode-server/*
+__pycache__
+.pytest_cache/*
+
+!.keeps
+/code/models
+/code/__pycache__
+config.bat
+node_modules
